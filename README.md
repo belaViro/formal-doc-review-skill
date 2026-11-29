@@ -1,16 +1,56 @@
-# Formal Document Review
+# 正式文档写作与审查
 
-A Codex skill for drafting, revising, and reviewing formal documents such as papers, assignments, reports, and briefings.
+一个用于论文、作业、调查报告、工作汇报等正式文档的 Codex skill，覆盖起草、修改和交付前审查。
 
-It focuses on two practical safeguards:
+它重点解决两个常见问题：
 
-- Keep editing notes, process explanations, handoff reminders, and irrelevant disclaimers out of the final deliverable.
-- Review from the intended evaluator's perspective and change only what has a concrete, reader-relevant problem.
+- **成稿夹带过程说明**：把编辑说明、生成过程、交接提醒或无关声明写进正式文件，影响读者阅读和评价。
+- **为了修改而修改**：机械满足要求或替换措辞，却没有判断修改在老师、审稿人、领导等审查者看来是否合理。
 
-## Install
+## 核心规则
 
-Copy the `formal-doc-review` skill folder into your Codex skills directory, typically `~/.codex/skills/` (on Windows, `%USERPROFILE%\.codex\skills\`). The skill folder must contain `SKILL.md` at its root.
+1. **先明确要求和读者**：阅读原始材料，确认文档用途、评价标准、格式要求和本次修改范围。
+2. **先审内容，再润色表达**：依次检查任务回应、事实与数据、证据与结论、建议依据，最后检查结构、措辞和格式。
+3. **区分问题轻重**：区分必须修正的问题、值得改进的问题和个人偏好；保留已经准确、清楚、合理的内容。
+4. **每处修改都要有理由**：明确原文有什么问题、为什么影响读者、修改如何解决问题，避免无依据的扩写或重构。
+5. **保持正式成稿干净**：不把内部审查记录、工具使用说明、提交提醒和工作安排混进正文；保留与主题有关的方法、来源和研究局限。
+6. **交付前换位审查**：站在实际检查者的角度通读完整文件，检查论证是否成立、建议是否有依据、格式是否符合要求，并撤销没有实际改善的修改。
 
-## Scope
+## 适用场景
 
-The skill guides document work; it does not impose one format or a fixed number of edits. Follow the user's assignment, genre, and requested scope.
+- 根据任务书或模板撰写论文、作业和报告。
+- 清理 Word 文档中混入的编辑说明、过程措辞和无关声明。
+- 在保留原意和合理结构的前提下修改现有文稿。
+- 提交前模拟老师、审稿人或领导进行完整审查。
+
+## 安装
+
+将本仓库克隆到 Codex 的 skills 目录。若使用默认目录，可运行：
+
+**Windows（PowerShell）**
+
+```powershell
+git clone https://github.com/belaViro/formal-doc-review-skill.git "$env:USERPROFILE\.codex\skills\formal-doc-review"
+```
+
+**macOS / Linux**
+
+```bash
+git clone https://github.com/belaViro/formal-doc-review-skill.git ~/.codex/skills/formal-doc-review
+```
+
+也可以下载仓库，将包含 `SKILL.md` 的文件夹放入自己的 Codex skills 目录。若已配置自定义目录，请使用对应路径。
+
+## 使用示例
+
+```text
+使用 formal-doc-review，按照任务要求修改这份报告，保留原有格式。
+完成后站在老师的角度通读，检查数据、论证和结论是否合理。
+编辑说明和交付提醒放在聊天回复里，不要写进正式文档。
+```
+
+## 使用边界
+
+本 skill 提供写作和审查规则，不强制统一模板、固定评分或修改数量。实际执行时以用户要求、文体和原始材料为准；不编造事实、数据、来源或已经完成的核验。需要说明的未解决问题应在正式文档之外向用户交代。
+
+完整规则见 [SKILL.md](SKILL.md)。
